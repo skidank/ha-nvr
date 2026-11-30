@@ -191,7 +191,7 @@ class NvrBrowserPanel extends HTMLElement {
                background: transparent; color: inherit; font-size: 13px; }
         .grid { display: grid; gap: 12px; padding: 14px;
                 grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
-        .card { background: #000; border-radius: 10px; overflow: hidden; cursor: pointer; position: relative;
+        .card { background: var(--card-background-color, #1c1c1c); color: var(--primary-text-color, #e1e1e1); border-radius: 10px; overflow: hidden; cursor: pointer; position: relative;
                 box-shadow: 0 1px 4px rgba(0,0,0,.5); transition: transform .08s ease; }
         .card:hover { transform: translateY(-2px); }
         .thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #222; }

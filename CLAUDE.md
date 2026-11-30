@@ -12,7 +12,7 @@ thumbnails, click-to-play lightbox) that replaces HA's clunky Media browser for
 the `/config/nvr` motion clips. It must **never** modify the recording automations
 or any file under `/config/nvr`.
 
-Current dev version: **0.9.4**. The released (HACS) version may lag this working
+Current dev version: **0.9.5**. The released (HACS) version may lag this working
 tree — bump `VERSION` when cutting a release (see Releasing).
 
 It also exposes a small **TV-pairing** API so the companion Roku app
@@ -172,6 +172,7 @@ nvr_browser/
     can't loop) and bails when `location.pathname` no longer matches the mount
     path (so navigating to another panel is ignored). Listeners are removed in
     `disconnectedCallback`.
+- **Theming:** clip cards use `--card-background-color` / `--primary-text-color` (not hard-coded black) so the meta text stays readable in HA light mode (0.9.5).
 - **Rendering safety:** `camera`/`object`/`date`/`time` all come from folder &
   file names on disk, so they're untrusted when injected into `innerHTML`. Any
   such value interpolated into markup MUST go through `_esc()` (and the object

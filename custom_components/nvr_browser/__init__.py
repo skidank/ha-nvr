@@ -58,7 +58,7 @@ PANEL_URL_PATH = "nvr-browser"
 PANEL_TITLE = "NVR"
 PANEL_ICON = "mdi:filmstrip-box-multiple"
 WEBCOMPONENT_NAME = "nvr-browser-panel"
-VERSION = "0.9.4"
+VERSION = "0.9.5"
 
 # --- TV pairing (device-authorization flow for the Roku app) ---------------
 # A TV has no HA credentials, so it can't just call the authed events API. The
