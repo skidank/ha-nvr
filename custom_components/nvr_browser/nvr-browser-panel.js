@@ -199,7 +199,7 @@ class NvrBrowserPanel extends HTMLElement {
         .meta .when { font-variant-numeric: tabular-nums; }
         .meta .cam { opacity: .75; font-size: 12px; }
         .badges { position: absolute; top: 6px; left: 6px; display: flex; gap: 4px; }
-        .badge { font-size: 11px; background: rgba(0,0,0,.65); border: 1px solid rgba(255,255,255,.4);
+        .badge { font-size: 11px; color: #fff; background: rgba(0,0,0,.65); border: 1px solid rgba(255,255,255,.4);
                  border-radius: 10px; padding: 1px 7px; text-transform: capitalize; }
         .badge.person { background: #c0392b; border-color: #e74c3c; }
         .badge.cat { background: #8e44ad; border-color: #9b59b6; }
